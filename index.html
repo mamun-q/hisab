@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>হিসাব (Hisab) — বাংলা ক্যালকুলেটর ও টুলস | Md Mamun Hossen Limon</title>
+<meta name="description" content="হিসাব — বাংলা ক্যালকুলেটর ও টুলস: আয়-ব্যয় হিসাব, SSC/HSC GPA, CGPA ও বয়স হিসাব। তৈরি করেছেন Md Mamun Hossen Limon।">
+<meta name="keywords" content="হিসাব, GPA calculator Bangladesh, SSC GPA হিসাব, CGPA calculator, বয়স ক্যালকুলেটর, আয় ব্যয় হিসাব, Md Mamun Hossen Limon">
+<meta name="author" content="Md Mamun Hossen Limon">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="google-site-verification" content="MFag6rltsudTOTjJ8JtksKM4BBWqEkIi46n7598j5bE">
+<link rel="canonical" href="https://mamun-q.github.io/hisab/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b6e4f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bn_BD">
+<meta property="og:site_name" content="হিসাব (Hisab)">
+<meta property="og:title" content="হিসাব (Hisab) — বাংলা ক্যালকুলেটর ও টুলস | Md Mamun Hossen Limon">
+<meta property="og:description" content="হিসাব — বাংলা ক্যালকুলেটর ও টুলস: আয়-ব্যয় হিসাব, SSC/HSC GPA, CGPA ও বয়স হিসাব। তৈরি করেছেন Md Mamun Hossen Limon।">
+<meta property="og:url" content="https://mamun-q.github.io/hisab/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="হিসাব (Hisab) — বাংলা ক্যালকুলেটর ও টুলস | Md Mamun Hossen Limon">
+<meta name="twitter:description" content="হিসাব — বাংলা ক্যালকুলেটর ও টুলস: আয়-ব্যয় হিসাব, SSC/HSC GPA, CGPA ও বয়স হিসাব। তৈরি করেছেন Md Mamun Hossen Limon।">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"হিসাব (Hisab)","url":"https://mamun-q.github.io/hisab/","inLanguage":"bn","author":{"@type":"Person","name":"Md Mamun Hossen Limon","url":"https://mamunhossen.is-a.dev/","sameAs":["https://www.facebook.com/61597377434000","https://www.instagram.com/mamunhossenlimon/","https://www.threads.net/@mamunhossenlimon","https://x.com/MamunHossenLimo","https://github.com/mamun-q"]}}</script>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:#f4f7f5;color:#14201a;line-height:1.6}
+.wrap{max-width:720px;margin:0 auto;padding:16px 14px 40px}
+header{background:#0b6e4f;color:#fff;border-radius:16px;padding:22px 18px;text-align:center}
+header .mark{width:52px;height:52px;margin:0 auto 8px;display:block}
+h1{margin:0;font-size:1.7rem;line-height:1.3}
+header p{margin:6px 0 0;opacity:.92;font-size:.98rem}
+header a{color:#ffe9a8}
+.card{background:#fff;border:1px solid #dfe8e2;border-radius:16px;padding:18px 16px;margin-top:16px;box-shadow:0 1px 4px rgba(11,60,40,.06)}
+h2{margin:0 0 4px;font-size:1.25rem;color:#0b6e4f}
+.hint{margin:0 0 14px;color:#4c5b53;font-size:.92rem}
+label{display:block;font-weight:600;font-size:.95rem;margin:12px 0 4px}
+input,select{width:100%;min-height:48px;padding:10px 12px;font-size:1rem;border:1px solid #b9c9bf;border-radius:10px;background:#fff;color:#14201a}
+input:focus,select:focus{outline:2px solid #0b6e4f;outline-offset:1px}
+.row{display:flex;gap:10px}
+.row>div{flex:1;min-width:0}
+button{min-height:48px;padding:10px 16px;font-size:1rem;font-weight:700;border:0;border-radius:10px;cursor:pointer}
+.btn-main{width:100%;margin-top:16px;background:#0b6e4f;color:#fff}
+.btn-main:active{background:#095c42}
+.btn-ghost{background:#eef3f0;color:#0b6e4f;border:1px solid #cfe0d6}
+.totals{display:flex;gap:10px;margin-top:16px;text-align:center}
+.totals div{flex:1;background:#f0f6f2;border-radius:12px;padding:12px 6px;min-width:0}
+.totals .lab{display:block;font-size:.85rem;color:#4c5b53}
+.totals .val{display:block;font-size:1.15rem;font-weight:800;word-break:break-word}
+.val.in{color:#0b6e4f}.val.out{color:#b3261e}.val.bal{color:#14457a}
+ul.entries{list-style:none;margin:16px 0 0;padding:0}
+ul.entries li{display:flex;align-items:center;gap:10px;padding:10px 4px;border-top:1px solid #e4ece7}
+ul.entries .what{flex:1;min-width:0;word-break:break-word}
+ul.entries .amt{font-weight:700;white-space:nowrap}
+.amt.in{color:#0b6e4f}.amt.out{color:#b3261e}
+.del{background:#fbeae9;color:#b3261e;min-height:40px;padding:6px 12px;font-size:.9rem}
+.empty{color:#4c5b53;text-align:center;padding:14px 0 4px}
+.result{margin-top:16px;background:#f0f6f2;border-radius:12px;padding:14px;text-align:center;font-size:1.05rem}
+.result strong{font-size:1.4rem;color:#0b6e4f}
+.msg{margin-top:10px;color:#b3261e;font-size:.92rem;min-height:1.2em}
+footer{margin-top:24px;text-align:center;color:#4c5b53;font-size:.92rem}
+footer a{color:#0b6e4f}
+footer p{margin:8px 0}
+@media (min-width:640px){.wrap{padding:24px 20px 48px}h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<svg class="mark" viewBox="0 0 64 64" role="img" aria-label="হিসাব"><rect x="10" y="4" width="44" height="56" rx="8" fill="#ffffff"/><rect x="17" y="11" width="30" height="12" rx="3" fill="#0b6e4f"/><g fill="#0b6e4f"><circle cx="21" cy="32" r="3.4"/><circle cx="32" cy="32" r="3.4"/><circle cx="43" cy="32" r="3.4"/><circle cx="21" cy="43" r="3.4"/><circle cx="32" cy="43" r="3.4"/><circle cx="43" cy="43" r="3.4"/><circle cx="21" cy="54" r="3.4"/><circle cx="32" cy="54" r="3.4"/></g><rect x="38" y="49" width="10" height="10" rx="3" fill="#e8a13a"/></svg>
+<h1>হিসাব (Hisab)</h1>
+<p>বাংলা ক্যালকুলেটর ও টুলস — আয়-ব্যয়, SSC/HSC GPA, CGPA, বয়স</p>
+<p>তৈরি করেছেন <strong>Md Mamun Hossen Limon</strong> (মোঃ মামুন হোসেন লিমন) — <a href="https://mamunhossen.is-a.dev/">পরিচিতি</a></p>
+</header>
+
+<section class="card" aria-labelledby="h-money">
+<h2 id="h-money">আয়-ব্যয় হিসাব</h2>
+<p class="hint">আয় বা ব্যয় যোগ করুন — মোট ও ব্যালেন্স নিজে নিজে হিসাব হবে। তথ্য আপনার ফোনের ব্রাউজারেই সেভ থাকে (localStorage), কোথাও পাঠানো হয় না।</p>
+<form id="money-form">
+<div class="row">
+<div>
+<label for="m-type">ধরন</label>
+<select id="m-type">
+<option value="in">আয়</option>
+<option value="out">ব্যয়</option>
+</select>
+</div>
+<div>
+<label for="m-amount">পরিমাণ (টাকা)</label>
+<input id="m-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="যেমন: 500" required>
+</div>
+</div>
+<label for="m-note">বিবরণ (ঐচ্ছিক)</label>
+<input id="m-note" type="text" maxlength="80" placeholder="যেমন: বেতন, বাজার, যাতায়াত">
+<button class="btn-main" type="submit">যোগ করুন</button>
+<p class="msg" id="m-msg" role="alert"></p>
+</form>
+<div class="totals">
+<div><span class="lab">মোট আয়</span><span class="val in" id="t-in">৳০</span></div>
+<div><span class="lab">মোট ব্যয়</span><span class="val out" id="t-out">৳০</span></div>
+<div><span class="lab">ব্যালেন্স</span><span class="val bal" id="t-bal">৳০</span></div>
+</div>
+<ul class="entries" id="entries"></ul>
+<p class="empty" id="entries-empty">এখনো কোনো হিসাব যোগ করা হয়নি।</p>
+<button class="btn-ghost" type="button" id="clear-all" hidden>সব হিসাব মুছে ফেলুন</button>
+</section>
+
+<section class="card" aria-labelledby="h-gpa">
+<h2 id="h-gpa">SSC/HSC GPA ও CGPA হিসাব</h2>
+<p class="hint">প্রতিটি বিষয়ের গ্রেড পয়েন্ট (যেমন A+ = 5.00, A = 4.00) ও ক্রেডিট/ওজন (সাধারণত 1) দিয়ে যোগ করুন। GPA/CGPA = মোট (পয়েন্ট × ক্রেডিট) ÷ মোট ক্রেডিট।</p>
+<form id="gpa-form">
+<div class="row">
+<div>
+<label for="g-point">গ্রেড পয়েন্ট</label>
+<input id="g-point" type="number" inputmode="decimal" min="0" max="5" step="any" placeholder="যেমন: 5.00" required>
+</div>
+<div>
+<label for="g-credit">ক্রেডিট / ওজন</label>
+<input id="g-credit" type="number" inputmode="decimal" min="0" step="any" value="1" required>
+</div>
+</div>
+<button class="btn-main" type="submit">বিষয় যোগ করুন</button>
+<p class="msg" id="g-msg" role="alert"></p>
+</form>
+<ul class="entries" id="gpa-entries"></ul>
+<div class="result" id="gpa-result" hidden>আপনার GPA/CGPA: <strong id="gpa-value">—</strong><br><span id="gpa-detail"></span></div>
+<button class="btn-ghost" type="button" id="gpa-clear" hidden>সব বিষয় মুছে ফেলুন</button>
+</section>
+
+<section class="card" aria-labelledby="h-age">
+<h2 id="h-age">বয়স হিসাব</h2>
+<p class="hint">জন্মতারিখ দিন — আজকের তারিখ অনুযায়ী বয়স বছর, মাস ও দিনে হিসাব হবে।</p>
+<form id="age-form">
+<label for="a-dob">জন্মতারিখ</label>
+<input id="a-dob" type="date" required>
+<button class="btn-main" type="submit">বয়স হিসাব করুন</button>
+<p class="msg" id="a-msg" role="alert"></p>
+</form>
+<div class="result" id="age-result" hidden>আপনার বয়স: <strong id="age-value">—</strong></div>
+</section>
+
+<footer>
+<p>© 2026 Md Mamun Hossen Limon</p>
+<p>Md Mamun Hossen Limon-এর অন্য সাইট: <a href="https://mamun-q.github.io/MeetBook/">MeetBook</a> · <a href="https://mamun-q.github.io/addabook/">আড্ডাBook</a> · <a href="https://porashona-edu.blogspot.com/">পড়াশোনা</a> · <a href="https://porashona-education.blogspot.com/">পড়াশোনা এডুকেশন</a> · <a href="https://mamunhossen.is-a.dev/">Md Mamun Hossen Limon</a> · <a href="https://mamun-q.github.io/limon-labs/">LIMON Labs</a> · <a href="https://mamun-q.github.io/fuchka-mama/">ফুচকা মামা</a> · <a href="https://mamun-q.github.io/dhaka-world/">ঢাকা ওয়ার্ল্ড</a></p>
+<p>Md Mamun Hossen Limon: <a href="https://www.facebook.com/61597377434000">Facebook</a> · <a href="https://www.instagram.com/mamunhossenlimon/">Instagram</a> · <a href="https://www.threads.net/@mamunhossenlimon">Threads</a> · <a href="https://x.com/MamunHossenLimo">X</a> · <a href="https://github.com/mamun-q">GitHub</a></p>
+</footer>
+</div>
+
+<script>
+"use strict";
+/* Pure calculation helpers (also unit-tested outside the browser). */
+function hisabTotals(entries) {
+  var totalIn = 0, totalOut = 0;
+  for (var i = 0; i < entries.length; i++) {
+    var amt = Number(entries[i].amount) || 0;
+    if (entries[i].type === "in") totalIn += amt; else totalOut += amt;
+  }
+  return { totalIn: totalIn, totalOut: totalOut, balance: totalIn - totalOut };
+}
+function hisabGpa(subjects) {
+  var points = 0, credits = 0;
+  for (var i = 0; i < subjects.length; i++) {
+    var p = Number(subjects[i].point) || 0;
+    var c = Number(subjects[i].credit) || 0;
+    points += p * c; credits += c;
+  }
+  if (credits <= 0) return null;
+  return { gpa: points / credits, credits: credits, count: subjects.length };
+}
+function hisabAge(dob, today) {
+  var years = today.getFullYear() - dob.getFullYear();
+  var months = today.getMonth() - dob.getMonth();
+  var days = today.getDate() - dob.getDate();
+  if (days < 0) {
+    months -= 1;
+    var prevMonthDays = new Date(today.getFullYear(), today.getMonth(), 0).getDate();
+    days += prevMonthDays;
+  }
+  if (months < 0) { years -= 1; months += 12; }
+  if (years < 0) return null;
+  return { years: years, months: months, days: days };
+}
+function bnNum(n, digits) {
+  try {
+    return Number(n).toLocaleString("bn-BD", { minimumFractionDigits: digits || 0, maximumFractionDigits: digits || 0 });
+  } catch (e) { return String(n); }
+}
+
+if (typeof document !== "undefined") {
+  var KEY = "hisab_entries_v1";
+  var entries = [];
+  try {
+    var saved = window.localStorage.getItem(KEY);
+    if (saved) { var parsed = JSON.parse(saved); if (Array.isArray(parsed)) entries = parsed; }
+  } catch (e) { entries = []; }
+
+  function save() {
+    try { window.localStorage.setItem(KEY, JSON.stringify(entries)); } catch (e) {}
+  }
+  function el(id) { return document.getElementById(id); }
+
+  function renderMoney() {
+    var t = hisabTotals(entries);
+    el("t-in").textContent = "৳" + bnNum(t.totalIn);
+    el("t-out").textContent = "৳" + bnNum(t.totalOut);
+    el("t-bal").textContent = (t.balance < 0 ? "-৳" : "৳") + bnNum(Math.abs(t.balance));
+    var list = el("entries");
+    list.textContent = "";
+    entries.forEach(function (entry, idx) {
+      var li = document.createElement("li");
+      var what = document.createElement("span");
+      what.className = "what";
+      what.textContent = (entry.type === "in" ? "আয়" : "ব্যয়") + (entry.note ? " — " + entry.note : "");
+      var amt = document.createElement("span");
+      amt.className = "amt " + entry.type;
+      amt.textContent = (entry.type === "in" ? "+৳" : "-৳") + bnNum(entry.amount);
+      var del = document.createElement("button");
+      del.type = "button"; del.className = "del"; del.textContent = "মুছুন";
+      del.setAttribute("aria-label", "এই হিসাব মুছুন");
+      del.addEventListener("click", function () {
+        entries.splice(idx, 1); save(); renderMoney();
+      });
+      li.appendChild(what); li.appendChild(amt); li.appendChild(del);
+      list.appendChild(li);
+    });
+    el("entries-empty").hidden = entries.length > 0;
+    el("clear-all").hidden = entries.length === 0;
+  }
+
+  el("money-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var amount = parseFloat(el("m-amount").value);
+    if (!isFinite(amount) || amount <= 0) {
+      el("m-msg").textContent = "সঠিক পরিমাণ দিন (০-এর বেশি সংখ্যা)।";
+      return;
+    }
+    el("m-msg").textContent = "";
+    entries.push({ type: el("m-type").value === "out" ? "out" : "in", amount: amount, note: el("m-note").value.trim() });
+    save(); renderMoney();
+    el("m-amount").value = ""; el("m-note").value = "";
+    el("m-amount").focus();
+  });
+  el("clear-all").addEventListener("click", function () {
+    if (window.confirm("সব হিসাব মুছে ফেলবেন?")) { entries = []; save(); renderMoney(); }
+  });
+  renderMoney();
+
+  var subjects = [];
+  function renderGpa() {
+    var list = el("gpa-entries");
+    list.textContent = "";
+    subjects.forEach(function (s, idx) {
+      var li = document.createElement("li");
+      var what = document.createElement("span");
+      what.className = "what";
+      what.textContent = "বিষয় " + bnNum(idx + 1) + " — পয়েন্ট " + bnNum(s.point, 2) + ", ক্রেডিট " + bnNum(s.credit);
+      var del = document.createElement("button");
+      del.type = "button"; del.className = "del"; del.textContent = "মুছুন";
+      del.setAttribute("aria-label", "এই বিষয় মুছুন");
+      del.addEventListener("click", function () { subjects.splice(idx, 1); renderGpa(); });
+      li.appendChild(what); li.appendChild(del);
+      list.appendChild(li);
+    });
+    var r = hisabGpa(subjects);
+    el("gpa-result").hidden = !r;
+    el("gpa-clear").hidden = subjects.length === 0;
+    if (r) {
+      el("gpa-value").textContent = bnNum(r.gpa, 2);
+      el("gpa-detail").textContent = bnNum(r.count) + "টি বিষয়, মোট ক্রেডিট " + bnNum(r.credits);
+    }
+  }
+  el("gpa-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var point = parseFloat(el("g-point").value);
+    var credit = parseFloat(el("g-credit").value);
+    if (!isFinite(point) || point < 0 || point > 5 || !isFinite(credit) || credit <= 0) {
+      el("g-msg").textContent = "গ্রেড পয়েন্ট ০–৫-এর মধ্যে ও ক্রেডিট ০-এর বেশি দিন।";
+      return;
+    }
+    el("g-msg").textContent = "";
+    subjects.push({ point: point, credit: credit });
+    renderGpa();
+    el("g-point").value = ""; el("g-point").focus();
+  });
+  el("gpa-clear").addEventListener("click", function () { subjects = []; renderGpa(); });
+  renderGpa();
+
+  el("age-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var v = el("a-dob").value;
+    if (!v) { el("a-msg").textContent = "জন্মতারিখ দিন।"; return; }
+    var parts = v.split("-");
+    var dob = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+    var age = hisabAge(dob, new Date());
+    if (!age) {
+      el("a-msg").textContent = "জন্মতারিখ ভবিষ্যতের হতে পারে না।";
+      el("age-result").hidden = true;
+      return;
+    }
+    el("a-msg").textContent = "";
+    el("age-value").textContent = bnNum(age.years) + " বছর " + bnNum(age.months) + " মাস " + bnNum(age.days) + " দিন";
+    el("age-result").hidden = false;
+  });
+}
+</script>
+</body>
+</html>
