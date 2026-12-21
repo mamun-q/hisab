@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>হিসাব (Hisab) — বাংলা ক্যালকুলেটর ও টুলস | Md Mamun Hossen Limon</title>
-<meta name="description" content="হিসাব — বাংলা ক্যালকুলেটর ও টুলস: আয়-ব্যয় হিসাব, SSC/HSC GPA, CGPA ও বয়স হিসাব। তৈরি করেছেন Md Mamun Hossen Limon।">
-<meta name="keywords" content="হিসাব, GPA calculator Bangladesh, SSC GPA হিসাব, CGPA calculator, বয়স ক্যালকুলেটর, আয় ব্যয় হিসাব, Md Mamun Hossen Limon">
+<meta name="description" content="হিসাব — বাংলা ক্যালকুলেটর ও টুলস: আয়-ব্যয় হিসাব, SSC/HSC GPA, CGPA, বয়স ও রুপি-টাকা হিসাব। তৈরি করেছেন Md Mamun Hossen Limon।">
+<meta name="keywords" content="হিসাব, GPA calculator Bangladesh, SSC GPA হিসাব, CGPA calculator, বয়স ক্যালকুলেটর, আয় ব্যয় হিসাব, রুপি টাকা হিসাব, rupee to taka, Md Mamun Hossen Limon">
 <meta name="author" content="Md Mamun Hossen Limon">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'self'; form-action 'self'">
@@ -71,7 +71,7 @@ footer p{margin:8px 0}
 <header>
 <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="হিসাব"><rect x="10" y="4" width="44" height="56" rx="8" fill="#ffffff"/><rect x="17" y="11" width="30" height="12" rx="3" fill="#0b6e4f"/><g fill="#0b6e4f"><circle cx="21" cy="32" r="3.4"/><circle cx="32" cy="32" r="3.4"/><circle cx="43" cy="32" r="3.4"/><circle cx="21" cy="43" r="3.4"/><circle cx="32" cy="43" r="3.4"/><circle cx="43" cy="43" r="3.4"/><circle cx="21" cy="54" r="3.4"/><circle cx="32" cy="54" r="3.4"/></g><rect x="38" y="49" width="10" height="10" rx="3" fill="#e8a13a"/></svg>
 <h1>হিসাব (Hisab)</h1>
-<p>বাংলা ক্যালকুলেটর ও টুলস — আয়-ব্যয়, SSC/HSC GPA, CGPA, বয়স</p>
+<p>বাংলা ক্যালকুলেটর ও টুলস — আয়-ব্যয়, SSC/HSC GPA, CGPA, বয়স, রুপি-টাকা</p>
 <p>তৈরি করেছেন <strong>Md Mamun Hossen Limon</strong> (মোঃ মামুন হোসেন লিমন) — <a href="https://mamunhossen.is-a.dev/">পরিচিতি</a></p>
 </header>
 
@@ -141,6 +141,25 @@ footer p{margin:8px 0}
 <div class="result" id="age-result" hidden>আপনার বয়স: <strong id="age-value">—</strong></div>
 </section>
 
+<section class="card" aria-labelledby="h-fx">
+<h2 id="h-fx">রুপি-টাকা হিসাব</h2>
+<p class="hint">ভারতীয় রুপি (₹) আর বাংলাদেশি টাকার (৳) হিসাব — যেকোনো ঘরে সংখ্যা লিখলেই অন্য ঘরে হিসাব দেখাবে। বাটা নিজের মতো বদলে নিতে পারবেন।</p>
+<label for="fx-rate">বাটা — ১০০ টাকায় কত রুপি</label>
+<input id="fx-rate" type="number" inputmode="decimal" min="0" step="any" value="76">
+<div class="row">
+<div>
+<label for="fx-rp">রুপি (₹)</label>
+<input id="fx-rp" type="number" inputmode="decimal" min="0" step="any" placeholder="যেমন: 760">
+</div>
+<div>
+<label for="fx-tk">টাকা (৳)</label>
+<input id="fx-tk" type="number" inputmode="decimal" min="0" step="any" placeholder="যেমন: 1000">
+</div>
+</div>
+<p class="msg" id="fx-msg" role="alert"></p>
+<div class="result" id="fx-result" hidden><strong id="fx-value">—</strong></div>
+</section>
+
 <footer>
 <p>© 2026 Md Mamun Hossen Limon</p>
 <p>Md Mamun Hossen Limon-এর অন্য সাইট: <a href="https://mamun-q.github.io/MeetBook/">MeetBook</a> · <a href="https://mamun-q.github.io/addabook/">আড্ডাBook</a> · <a href="https://porashona-edu.blogspot.com/">পড়াশোনা</a> · <a href="https://porashona-education.blogspot.com/">পড়াশোনা এডুকেশন</a> · <a href="https://mamunhossen.is-a.dev/">Md Mamun Hossen Limon</a> · <a href="https://mamun-q.github.io/limon-labs/">LIMON Labs</a> · <a href="https://mamun-q.github.io/fuchka-mama/">ফুচকা মামা</a> · <a href="https://mamun-q.github.io/dhaka-world/">ঢাকা ওয়ার্ল্ড</a></p>
@@ -181,6 +200,15 @@ function hisabAge(dob, today) {
   if (months < 0) { years -= 1; months += 12; }
   if (years < 0) return null;
   return { years: years, months: months, days: days };
+}
+/* rate = rupees per 100 taka (default 76). */
+function hisabRpToTk(rupees, rate) {
+  if (!isFinite(rupees) || !isFinite(rate) || rate <= 0) return null;
+  return rupees * 100 / rate;
+}
+function hisabTkToRp(taka, rate) {
+  if (!isFinite(taka) || !isFinite(rate) || rate <= 0) return null;
+  return taka * rate / 100;
 }
 function bnNum(n, digits) {
   try {
@@ -303,6 +331,35 @@ if (typeof document !== "undefined") {
     el("age-value").textContent = bnNum(age.years) + " বছর " + bnNum(age.months) + " মাস " + bnNum(age.days) + " দিন";
     el("age-result").hidden = false;
   });
+
+  var fxLast = "rp";
+  function fxShow() {
+    var rate = parseFloat(el("fx-rate").value);
+    if (!isFinite(rate) || rate <= 0) {
+      el("fx-msg").textContent = "সঠিক বাটা দিন (০-এর বেশি সংখ্যা)।";
+      el("fx-result").hidden = true;
+      return;
+    }
+    el("fx-msg").textContent = "";
+    var rp = parseFloat(el("fx-rp").value);
+    var tk = parseFloat(el("fx-tk").value);
+    if (fxLast === "rp" && isFinite(rp)) {
+      tk = hisabRpToTk(rp, rate);
+      el("fx-tk").value = Math.round(tk * 100) / 100;
+    } else if (fxLast === "tk" && isFinite(tk)) {
+      rp = hisabTkToRp(tk, rate);
+      el("fx-rp").value = Math.round(rp * 100) / 100;
+    }
+    if (isFinite(rp) && isFinite(tk)) {
+      el("fx-value").textContent = "₹" + bnNum(rp) + " = ৳" + bnNum(Math.round(tk));
+      el("fx-result").hidden = false;
+    } else {
+      el("fx-result").hidden = true;
+    }
+  }
+  el("fx-rp").addEventListener("input", function () { fxLast = "rp"; fxShow(); });
+  el("fx-tk").addEventListener("input", function () { fxLast = "tk"; fxShow(); });
+  el("fx-rate").addEventListener("input", fxShow);
 }
 </script>
 </body>
