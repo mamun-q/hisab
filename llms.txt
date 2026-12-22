@@ -1,0 +1,7 @@
+# হিসাব (Hisab)
+
+> Hisab is a free Bangla calculator and tools site: income-expense hisab, SSC/HSC GPA, CGPA, age calculator and rupee-taka converter. Created by Md Mamun Hossen Limon.
+
+## Main pages
+- [Hisab home](https://mamun-q.github.io/hisab/): All calculators on one mobile-first page.
+- [Sitemap](https://mamun-q.github.io/hisab/sitemap.xml)
